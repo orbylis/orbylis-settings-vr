@@ -1,9 +1,9 @@
 #!/bin/sh
-# The VR hardware now plugged in that the server's sandbox can be given (udev's OCULUS_HIDRAW=vr), one line each. The time
+# The VR hardware now plugged in that the server's sandbox can be given (udev's ORBYLIS_HIDRAW=vr), one line each. The time
 # udev first saw a device tells it from an earlier one that had the same name. SYS and UDEV_DATA are for the tests.
 for node in "${SYS:-/sys/class/hidraw}"/hidraw*; do
     [ -r "$node/dev" ] || continue
     data="${UDEV_DATA:-/run/udev/data}/c$(cat "$node/dev")"
-    grep -qsx 'E:OCULUS_HIDRAW=vr' "$data" && echo "${node##*/} $(sed -n 's/^I://p' "$data")"
+    grep -qsx 'E:ORBYLIS_HIDRAW=vr' "$data" && echo "${node##*/} $(sed -n 's/^I://p' "$data")"
 done
 exit 0

@@ -31,7 +31,7 @@ msgid ""
 msgstr ""
 
 #: data/vr.metainfo.xml.in:23
-msgid "Oculus Desktop Project"
+msgid "Orbylis Desktop Project"
 msgstr ""
 
 #: data/vr.metainfo.xml.in:30

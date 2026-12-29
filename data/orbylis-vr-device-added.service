@@ -3,4 +3,4 @@ Description=Let the VR headset server see newly plugged in VR hardware
 
 [Service]
 Type=simple
-ExecStart=@libexecdir@/oculus-vr-device-added
+ExecStart=@libexecdir@/orbylis-vr-device-added

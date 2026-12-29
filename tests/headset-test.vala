@@ -1,12 +1,12 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // What the page talks to (Headset.vala): the server's interface, its user unit and which apps are installed.
 
 namespace Vr.Tests {
-    private const string DOMAIN = "com.oculusdesktop.settings.vr";
+    private const string DOMAIN = "org.orbylis.settings.vr";
     private TestDBus bus;
 
     public class ServerTest : TestCase {
@@ -185,8 +185,8 @@ namespace Vr.Tests {
             assert_true (run (false));
             assert_false (run ());
             var calls = read (root + "/systemctl");
-            assert_true ("--user enable --now oculus-vr-server.service\n" in calls);
-            assert_true ("--user disable --now oculus-vr-server.service\n" in calls);
+            assert_true ("--user enable --now orbylis-vr-server.service\n" in calls);
+            assert_true ("--user disable --now orbylis-vr-server.service\n" in calls);
         }
 
         private void says_when_it_could_not () {

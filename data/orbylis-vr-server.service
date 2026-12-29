@@ -7,7 +7,7 @@ After=graphical-session.target pipewire.service
 [Service]
 Type=dbus
 BusName=io.github.wivrn.Server
-ExecStart=@libexecdir@/oculus-vr-server
+ExecStart=@libexecdir@/orbylis-vr-server
 # The sandbox lives in a scope of its own, which stopping the unit would otherwise leave behind
 ExecStop=-/usr/bin/flatpak kill io.github.wivrn.wivrn
 Restart=on-failure

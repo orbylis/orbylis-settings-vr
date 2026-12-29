@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="addon">
-  <id>com.oculusdesktop.settings.vr</id>
-  <extends>com.oculusdesktop.settings</extends>
-  <translation type="gettext">com.oculusdesktop.settings.vr</translation>
+  <id>org.orbylis.settings.vr</id>
+  <extends>org.orbylis.settings</extends>
+  <translation type="gettext">org.orbylis.settings.vr</translation>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
 
-  <icon type="stock">com.oculusdesktop.settings.vr</icon>
+  <icon type="stock">org.orbylis.settings.vr</icon>
   <name>VR Headset Settings</name>
   <summary>Play PC VR games on a headset</summary>
   <description>
@@ -15,14 +15,14 @@
 
   <content_rating type="oars-1.1" />
 
-  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
-  <url type="help">https://oculusdesktop.com/help</url>
-  <url type="homepage">https://oculusdesktop.com/</url>
+  <url type="bugtracker">https://github.com/orbylis/issues/issues</url>
+  <url type="help">https://orbylis.org/help</url>
+  <url type="homepage">https://orbylis.org/</url>
 
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
-  <project_group>Oculus Desktop</project_group>
+  <project_group>Orbylis Desktop</project_group>
 
   <releases>
     <release version="27.0" date="2026-12-25" urgency="medium">

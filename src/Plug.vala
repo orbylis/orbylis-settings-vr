@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -15,10 +15,10 @@ public class Vr.Plug : Switchboard.Plug {
 
         Object (
             category: Category.HARDWARE,
-            code_name: "com.oculusdesktop.settings.vr",
+            code_name: "org.orbylis.settings.vr",
             display_name: _("VR Headset"),
             description: _("Play PC VR games on a headset"),
-            icon: "com.oculusdesktop.settings.vr",
+            icon: "org.orbylis.settings.vr",
             supported_settings: settings
         );
     }

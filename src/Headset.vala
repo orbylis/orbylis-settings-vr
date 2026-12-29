@@ -1,16 +1,16 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 /* What the page talks to: WiVRn's D-Bus interface on the session bus, the user unit that runs the server, and which
- * apps are installed. docs/adr/0046 in the Oculus documentation. */
+ * apps are installed. docs/adr/0046 in the Orbylis documentation. */
 namespace Vr {
     public const string SERVER_APP = "io.github.wivrn.wivrn";
     public const string STEAM_APP = "com.valvesoftware.Steam";
     public const string BUS_NAME = "io.github.wivrn.Server";
     public const string OBJECT_PATH = "/io/github/wivrn/Server";
-    public const string UNIT = "oculus-vr-server.service";
+    public const string UNIT = "orbylis-vr-server.service";
 
     public class PairedHeadset : Object {
         public string name { get; construct; }

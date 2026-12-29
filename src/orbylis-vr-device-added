@@ -1,15 +1,15 @@
 #!/bin/sh
 # Run when VR hardware is plugged in. A running sandbox gets no new devices, so the server is restarted to see it, but
 # never under a connected headset: then this waits for the headset to leave.
-started_with="${XDG_RUNTIME_DIR:?}/oculus-vr-server.devices"
-devices="$(dirname "$0")/oculus-vr-devices"
+started_with="${XDG_RUNTIME_DIR:?}/orbylis-vr-server.devices"
+devices="$(dirname "$0")/orbylis-vr-devices"
 # A set of dongles arrives together
 sleep "${SETTLE:-3}"
-while systemctl --user is-active --quiet oculus-vr-server.service; do
+while systemctl --user is-active --quiet orbylis-vr-server.service; do
     [ -n "$("$devices" | grep -vxF -f "$started_with" 2>/dev/null)" ] || exit 0
     connected=$(busctl --user get-property io.github.wivrn.Server /io/github/wivrn/Server io.github.wivrn.Server HeadsetConnected)
     if [ "$connected" = "b false" ]; then
-        exec systemctl --user try-restart oculus-vr-server.service
+        exec systemctl --user try-restart orbylis-vr-server.service
     fi
     sleep "${WAIT:-10}"
 done

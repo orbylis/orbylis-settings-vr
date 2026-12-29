@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -140,7 +140,7 @@ namespace Vr.Tests {
 
         private void found_by_searching () {
             var found = new Vr.Plug ();
-            assert_cmpstr (found.code_name, CompareOperator.EQ, "com.oculusdesktop.settings.vr");
+            assert_cmpstr (found.code_name, CompareOperator.EQ, "org.orbylis.settings.vr");
             assert_true (found.supported_settings.has_key ("input/vr"));
             Gee.TreeMap<string, string>? results = null;
             found.search.begin ("quest", (o, r) => results = found.search.end (r));
@@ -336,7 +336,7 @@ namespace Vr.Tests {
         try {
             var source = Environment.get_variable ("G_TEST_SRCDIR") ?? ".";
             File.new_for_path (Path.build_filename (source, "data", "icons", "vr.svg")).copy (
-                File.new_for_path (icons + "/com.oculusdesktop.settings.vr.svg"), FileCopyFlags.NONE
+                File.new_for_path (icons + "/org.orbylis.settings.vr.svg"), FileCopyFlags.NONE
             );
         } catch (Error e) {
             debug ("No icon: %s", e.message);

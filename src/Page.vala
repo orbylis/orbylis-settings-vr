@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -37,7 +37,7 @@ public class Vr.Page : Switchboard.SettingsPage {
     public Page () {
         Object (
             title: _("VR Headset"),
-            icon: new ThemedIcon ("com.oculusdesktop.settings.vr"),
+            icon: new ThemedIcon ("org.orbylis.settings.vr"),
             activatable: true,
             show_end_title_buttons: true,
             description: _("Play PC VR games on a Meta Quest or other standalone headset, over Wi-Fi or a USB cable.")

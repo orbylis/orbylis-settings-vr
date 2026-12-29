@@ -1,8 +1,8 @@
 #!/bin/sh
 # Runs the VR streaming server (WiVRn) on the discrete GPU where there is one, the GPU games render on. The server
 # encodes the frames games draw, so it has to see the same one.
-# What is plugged in as it starts, for oculus-vr-device-added to compare with
-"$(dirname "$0")/oculus-vr-devices" > "${XDG_RUNTIME_DIR:?}/oculus-vr-server.devices"
+# What is plugged in as it starts, for orbylis-vr-device-added to compare with
+"$(dirname "$0")/orbylis-vr-devices" > "${XDG_RUNTIME_DIR:?}/orbylis-vr-server.devices"
 # SteamVR's lighthouse driver (for its controllers and trackers) looks for Steam at ~/.steam/root, which in the server's
 # sandbox is the server's own copy of ~/.steam: point it at Flatpak Steam's folder
 steam="$HOME/.var/app/com.valvesoftware.Steam/.local/share/Steam"
