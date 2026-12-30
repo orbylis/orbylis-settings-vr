@@ -17,10 +17,10 @@ BuildRequires:  pkgconfig(gee-0.8)
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gobject-2.0)
-BuildRequires:  pkgconfig(granite-7) >= 7.7.0
+BuildRequires:  pkgconfig(granite-9) >= 9.0.0
 BuildRequires:  pkgconfig(gtk4) >= 4.22.0
 BuildRequires:  pkgconfig(json-glib-1.0)
-BuildRequires:  pkgconfig(switchboard-3)
+BuildRequires:  pkgconfig(orbylissettings)
 BuildRequires:  systemd-rpm-macros
 Requires:       orbylis-settings
 # The server runs on the games' GPU
@@ -62,7 +62,7 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
 
 %files
 %license %{_licensedir}/%{name}/COPYING
-%{_libdir}/switchboard-3/hardware/libvr.so
+%{_libdir}/orbylissettings/hardware/libvr.so
 %{_libexecdir}/orbylis-vr-server
 %{_libexecdir}/orbylis-vr-devices
 %{_libexecdir}/orbylis-vr-device-added

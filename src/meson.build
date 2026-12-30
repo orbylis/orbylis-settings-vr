@@ -4,14 +4,14 @@ plug_files = files(
     'Plug.vala',
 )
 
-switchboard_dep = dependency('switchboard-3')
+switchboard_dep = dependency('orbylissettings')
 switchboard_plugsdir = switchboard_dep.get_pkgconfig_variable('plugsdir', define_variable: ['libdir', libdir])
 
 plug_deps = [
     dependency('glib-2.0'),
     dependency('gio-2.0'),
     dependency('gobject-2.0'),
-    dependency('granite-7', version: '>=7.7.0'),
+    dependency('granite-9', version: '>=9.0.0'),
     dependency('gtk4', version: '>=4.22.0'),
     dependency('gee-0.8'),
     dependency('json-glib-1.0'),

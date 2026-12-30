@@ -8,7 +8,7 @@ panel is its interface, over D-Bus. See `docs/adr/0046-vr-headsets.md` in the Or
 
 You'll need the following dependencies:
 
-* libswitchboard-3-dev
+* liborbylissettings-dev
 * libgranite-7-dev
 * libgee-0.8-dev
 * meson

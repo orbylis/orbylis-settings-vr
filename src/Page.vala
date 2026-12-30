@@ -92,7 +92,7 @@ public class Vr.Page : Switchboard.SettingsPage {
         pair_button.clicked.connect (() => server.call.begin ("EnablePairing", new Variant ("(i)", PAIRING_SECONDS)));
 
         pin_label = new Gtk.Label ("") { selectable = true, hexpand = true, xalign = 0 };
-        pin_label.add_css_class (Granite.STYLE_CLASS_H2_LABEL);
+        pin_label.add_css_class ("title-2");
         cancel_button = new Gtk.Button.with_label (_("Stop Pairing")) { valign = CENTER };
         cancel_button.clicked.connect (() => server.call.begin ("DisablePairing"));
         pin_box = new Gtk.Box (HORIZONTAL, 12);
@@ -165,9 +165,9 @@ public class Vr.Page : Switchboard.SettingsPage {
             overflow = HIDDEN,
             selection_mode = NONE
         };
-        list.add_css_class (Granite.STYLE_CLASS_RICH_LIST);
-        list.add_css_class (Granite.STYLE_CLASS_CARD);
-        list.add_css_class (Granite.STYLE_CLASS_ROUNDED);
+        list.add_css_class ("rich-list");
+        list.add_css_class ("card");
+        list.add_css_class ("rounded");
         return list;
     }
 

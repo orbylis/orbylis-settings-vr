@@ -350,7 +350,8 @@ namespace Vr.Tests {
         Granite.init ();
         if (Environment.get_variable ("SHOTS") != null) {
             var settings = Gtk.Settings.get_default ();
-            settings.gtk_application_prefer_dark_theme = Environment.get_variable ("SHOT_DARK") != null;
+            settings.gtk_interface_color_scheme = Environment.get_variable ("SHOT_DARK") != null
+                ? Gtk.InterfaceColorScheme.DARK : Gtk.InterfaceColorScheme.LIGHT;
             settings.gtk_icon_theme_name = "elementary";
             settings.gtk_font_name = "Inter 9";
         }
